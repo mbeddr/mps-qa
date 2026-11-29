@@ -52,6 +52,7 @@
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
       <concept id="1225271177708" name="jetbrains.mps.baseLanguage.structure.StringType" flags="in" index="17QB3L" />
+      <concept id="1225271369338" name="jetbrains.mps.baseLanguage.structure.IsEmptyOperation" flags="nn" index="17RlXB" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
@@ -91,6 +92,7 @@
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
+      <concept id="1082113931046" name="jetbrains.mps.baseLanguage.structure.ContinueStatement" flags="nn" index="3N13vt" />
     </language>
     <language id="40ab19e9-751a-4433-b645-0e65160e58a0" name="org.mpsqa.lint.generic">
       <concept id="7741759128795038157" name="org.mpsqa.lint.generic.structure.CheckableScriptParameter" flags="ng" index="2j1K4_">
@@ -734,6 +736,17 @@
                         <ref role="37wK5l" to="tpcu:hEwIO9y" resolve="getFqName" />
                       </node>
                     </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="5C_$ln_SSl6" role="3cqZAp">
+                  <node concept="3clFbS" id="5C_$ln_SSl8" role="3clFbx">
+                    <node concept="3N13vt" id="5C_$ln_SUY4" role="3cqZAp" />
+                  </node>
+                  <node concept="2OqwBi" id="5C_$ln_ST2T" role="3clFbw">
+                    <node concept="37vLTw" id="5C_$ln_SSCU" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2Wh5DQ1R3yo" resolve="fqName" />
+                    </node>
+                    <node concept="17RlXB" id="5C_$ln_SUWw" role="2OqNvi" />
                   </node>
                 </node>
                 <node concept="3clFbJ" id="2Wh5DQ1R3yt" role="3cqZAp">
